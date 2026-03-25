@@ -1,0 +1,12 @@
+{
+  "name": "newsletter-builder",
+  "version": "1.0.0",
+  "description": "Build and send HTML newsletters via Gmail SMTP. Designed to land in primary inbox.",
+  "scripts": {
+    "send": "node scripts/send-newsletter.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.0"
+  },
+  "license": "MIT"
+}
