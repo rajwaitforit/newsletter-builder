@@ -186,6 +186,24 @@ Every third-party ESP (ConvertKit, Beehiiv, SendGrid, Mailgun, SES) uses shared 
 ## Content Quality > Platform
 The platform doesn't matter until the content earns subscribers. Nail the content first with Gmail SMTP, then move to a real platform when you're ready to grow.
 
+## ⚠️ Validation Step (MANDATORY before every send)
+
+AI models hallucinate. They will confidently write incorrect facts that look real. This is the #1 risk for any AI-generated newsletter — one wrong fact kills trust with subscribers permanently.
+
+**Before sending, validate EVERY factual claim:**
+
+1. **Sports scores/results**: Verify each score against ESPN.com or official league sites. Do NOT trust search snippets.
+2. **Upcoming games/schedules**: Visit the actual team schedule page (NBA.com, ESPN, etc.) and confirm opponent, time, home/away. NEVER guess a matchup.
+3. **Dates/times for events**: Visit the event page or venue site to confirm it's actually happening on the stated date.
+4. **People/names**: Confirm spelling, team, position, title from official sources.
+5. **Stats/records**: Cross-reference any stat with a second source.
+6. **Links**: Verify every URL loads and goes where you say it does.
+7. **News claims**: Confirm the core claim is real from an authoritative source — not just a search snippet.
+
+**The rule: if you can't verify it, don't include it.** Fewer items with accurate info beats more items with one wrong fact. 
+
+**Real example:** On 3/25/2026, an AI-generated newsletter told subscribers "Lakers vs Clippers tonight" when the Lakers actually played Indiana. A subscriber caught it immediately. Trust was damaged on the first email they ever received. This is what happens when search snippets or model guesses replace real verification.
+
 ## No-Repeat System
 Track every item sent across all issues to prevent repeats:
 ```json
